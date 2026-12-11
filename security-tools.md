@@ -19,6 +19,7 @@ This document provides a list of recommended tools for implementing the security
 - [Snyk](https://snyk.io/) - Find and fix vulnerabilities in dependencies
 - [Dependabot](https://github.com/dependabot) - Automated dependency updates
 - [ESLint Security Plugin](https://github.com/nodesecurity/eslint-plugin-security) - ESLint rules for Node.js security
+- [website-security-checklist](https://github.com/saahilgoel/website-security-checklist) - MIT checklist plus a passive, GET-only `check.sh` for the live site behind a vibe-coded app: HTTPS/TLS, security headers, cookies/CORS and exposed `.env`/`.git` files. Only check sites you own or are authorised to check.
 
 ## Logging & Monitoring
 
